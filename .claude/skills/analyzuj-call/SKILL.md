@@ -286,6 +286,38 @@ nevadí). Chyba nebo upozornění = oprav a spusť znovu.
 
 ---
 
+## 11b. Lead do CRM (DarkHorse CRM)
+
+Jen u **skutečných** hovorů, nikdy u smyšlených ukázek. Do CRM jde jen přehled — **žádný rozbor,
+skóre ani chyby**. Vytvoř `crm/{YYYY-MM-DD}_{slug}.json` (stejné datum a slug jako u rozboru):
+
+```json
+{
+  "name": "Firma nebo jméno",
+  "contact": "Kontaktní osoba",
+  "phone": "+420 …",
+  "link": "https://…",
+  "stage": "1 hovor",
+  "topic": "o čem se mluvilo, pár slov (např. reklamy, nábor lidí)",
+  "next_step": "co je dál potřeba udělat a dokdy",
+  "meeting_date": "2026-10-02",
+  "showed": "yes",
+  "result": "open",
+  "note": "2–4 věty: kdo to je, co řeší, na čem jste se dohodli. Bez hodnocení hovoru."
+}
+```
+
+- `stage`: `1 hovor` (první hovor proběhl; výchozí) · `2 hovor` (další hovor se stejným
+  klientem) · `domlouváme se` · `napsáno` · `necháme to být` (odmítl).
+- `result`: `CLOSED` → `won` · `LOST` → `lost` (a `stage: necháme to být`) · ostatní → `open`.
+- Telefon, e-mail a odkaz vyplň, jen když zazněly v hovoru nebo jsou v `prospects/`. **Nevymýšlej.**
+- Ukaž uživatelce náhled: `node scripts/crm-sync.mjs crm/{soubor}.json`, a po jejím souhlasu
+  odešli: `node scripts/crm-sync.mjs crm/{soubor}.json --ano`. Jeden klient = jeden lead,
+  další hovor ho jen aktualizuje (doplní poznámku s datem).
+- Chybí-li `.env.crm` (heslo do CRM), jen to řekni a pokračuj dál — rozbor tím nezdržuj.
+
+---
+
 ## 12. Výstup do chatu
 
 Krátce — rozbor má v souboru a v aplikaci:
