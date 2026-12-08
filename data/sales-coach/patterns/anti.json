@@ -1,22 +1,22 @@
 [
   {
-    "id": "pitch-naslepo",
-    "title": "Pitch naslepo",
-    "whatHappens": "Prezentace začne dřív, než obchodník zjistí situaci prospecta.",
-    "why": "Scénář v Sell pak nemá z čeho stavět a prospect nemá důvod věřit, že se to týká jeho. Hovor bývá zdvořilý — a skončí „ozveme se\".",
-    "exampleQuote": "„Tak já vám rovnou ukážu, jak to u nás funguje.\"",
-    "exampleFromSlug": "2026-09-15_beauty-point_LOST",
-    "fix": "První otázka hovoru je vždycky o prospectovi: „Než vám cokoli ukážu — jak to u vás teď vypadá?\"",
-    "appearsInCalls": ["2026-09-15_beauty-point_LOST"]
+    "id": "cena-bez-navratnosti",
+    "title": "Cena bez výpočtu návratnosti",
+    "whatHappens": "Prospect se zeptá, jestli se mu to vyplatí, a obchodník místo čísla řekne cenu.",
+    "why": "Částky (nastavení, natáčení, správa, reklama) nejsou nikdy postavené vedle toho, kolik prospectovi vynese jeden klient. Prospect si návratnost nespočítá a odloží rozhodnutí.",
+    "exampleQuote": "„Tady ten první měsíc základní nastavení je za 40 tisíc a potom vlastně ty následný zprávy je potom za 15 tisíc.\"",
+    "exampleFromSlug": "2026-12-07_muller_ODLOZENO",
+    "fix": "„Zní to, že hlavní otázka je, jestli se vám to vrátí. Kolik vám průměrně vynese jeden nový klient?\" — a teprve s jeho číslem cenu.",
+    "appearsInCalls": ["2026-12-07_muller_ODLOZENO"]
   },
   {
-    "id": "rozmyslim-si-bez-otazky",
-    "title": "„Rozmyslím si\" bez otázky",
-    "whatHappens": "Na „musím si to rozmyslet\" obchodník jen souhlasí a hovor končí.",
-    "why": "Za „rozmyslím si\" je skoro vždy konkrétní pochybnost (cena, důvěra, čas). Když ji nevytáhneš na hovoru, prospect ji vyřeší sám — obvykle „ne\".",
-    "exampleQuote": "„Jasně, v pohodě, rozmyslete si to.\"",
-    "exampleFromSlug": "2026-09-15_beauty-point_LOST",
-    "fix": "„Jasně. Co konkrétně si potřebujete rozmyslet — cenu, jestli to bude fungovat, nebo něco jiného?\"",
-    "appearsInCalls": ["2026-09-15_beauty-point_LOST", "2026-10-02_kolar-servis_OPEN"]
+    "id": "priklad-bez-cisel",
+    "title": "Ukázka bez čísel výsledků",
+    "whatHappens": "Obchodník dvě minuty ukazuje hotový příklad (reklama, stránka, webinář), ale neřekne, co přinesl.",
+    "why": "Prospect nemá s čím porovnat cenu a o osm minut později řekne, že má málo informací a chce vidět výsledky.",
+    "exampleQuote": "„Kdyby se tohlencto dokázalo implementovat, bylo by takhle jako možné si představit?\"",
+    "exampleFromSlug": "2026-12-07_muller_ODLOZENO",
+    "fix": "U každého příkladu aspoň tři čísla: kolik lidí přišlo, kolik jich zavolalo, kolik klientů z toho bylo. Pak otázka: „Kolik takových schůzek byste potřeboval?\"",
+    "appearsInCalls": ["2026-12-07_muller_ODLOZENO"]
   }
 ]

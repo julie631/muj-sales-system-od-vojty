@@ -2,23 +2,23 @@
   {
     "id": "otazka-na-dopad",
     "title": "Otázka na dopad",
-    "description": "Místo obecné bolesti („mám málo klientů\") konkrétní číslo za konkrétní období — a prospect si sám spočítá, kolik ho to stojí. Vlastní číslo bere vážněji než tvoje.",
-    "quote": "Když se podíváte na minulý týden, kolik termínů vám zůstalo volných?",
-    "trigger": "V discovery, kdykoli prospect popíše problém obecně.",
-    "crossLine": "Funguje v jakékoli linii — stačí najít jeho „termíny\", „zakázky\" nebo „klienty\".",
-    "closedValidated": true,
-    "validatedBy": ["Klára Dvořáková (ukázka, CLOSED 65)"],
-    "usedInCalls": ["2026-08-26_studio-lotos_CLOSED", "2026-10-02_kolar-servis_OPEN"]
+    "description": "Místo obecné bolesti konkrétní číslo za konkrétní období — a prospect si sám spočítá, kolik ho to stojí. Vlastní číslo bere vážněji než tvoje.",
+    "quote": "Kolik vám průměrně vynese jeden nový klient?",
+    "trigger": "V discovery, kdykoli prospect popíše problém obecně, a vždy před cenou.",
+    "crossLine": "Funguje v jakékoli linii — stačí najít jeho „klienty\", „zakázky\" nebo „termíny\".",
+    "closedValidated": false,
+    "validatedBy": [],
+    "usedInCalls": []
   },
   {
     "id": "spolecny-hovor-s-rozhodovatelem",
     "title": "Společný hovor s rozhodovatelem",
     "description": "Když prospect potřebuje „probrat to s někým\", nenech ho to vysvětlovat sám. Domluv hovor ve třech — a zjisti, na co se ten druhý zeptá.",
-    "quote": "Co kdybychom si dali hovor ve třech, ať mu to vysvětlím rovnou já?",
-    "trigger": "Námitka „musím to probrat se společníkem / manželem / šéfem\".",
+    "quote": "Chtěl byste ji přizvat na další hovor, ať s námi projde čísla?",
+    "trigger": "Prospect zmíní někoho, s kým se radí (dceru, společníka, manželku).",
     "crossLine": "Hlavně B2B a rodinné firmy.",
     "closedValidated": false,
     "validatedBy": [],
-    "usedInCalls": ["2026-09-29_kancelar-novak_OPEN"]
+    "usedInCalls": ["2026-12-07_muller_ODLOZENO"]
   }
 ]
